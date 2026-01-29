@@ -1,0 +1,8 @@
+{
+  "name": "Premiere Tonight",
+  "description": "",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

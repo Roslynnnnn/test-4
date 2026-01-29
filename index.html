@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premiere Pro | Exclusive Events</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Bebas+Neue&family=Nunito:wght@700&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --heading-font: 'Bebas Neue', sans-serif;
+            --body-font: 'Outfit', sans-serif;
+            --accent-font: 'Ballet', cursive;
+            --timer-font: 'Nunito', sans-serif;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: var(--body-font);
+            background-color: #141414;
+            color: white;
+            margin: 0;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, h4, .brand-font {
+            font-family: var(--heading-font);
+        }
+        .font-timer {
+            font-family: var(--timer-font);
+            font-weight: 700;
+        }
+        h1, h2, h3, h4 {
+            letter-spacing: 0.15em;
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #141414;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #E50914;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #b20710;
+        }
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+
+        /* Print Optimization */
+        @media print {
+            body {
+                background-color: white !important;
+                color: black !important;
+            }
+            /* Hide everything except the ticket container */
+            nav, footer, #home, #trailer, #faq, .no-print, button:not(.ticket-print) {
+                display: none !important;
+            }
+            #root, main, #tickets {
+                margin: 0 !important;
+                padding: 0 !important;
+                background: white !important;
+            }
+            /* Ensure tickets are visible and properly formatted */
+            .ticket-container {
+                display: block !important;
+                background: white !important;
+            }
+            .ticket-card {
+                break-inside: avoid;
+                margin-bottom: 20px;
+                border: 1px solid #eee !important;
+                box-shadow: none !important;
+            }
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.38.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
